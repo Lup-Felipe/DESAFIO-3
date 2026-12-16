@@ -11,11 +11,7 @@
 
 Python (pandas, matplotlib e seaborn). Notebook: `analise/analise.ipynb`.
 
-## 3. Planilha do squad
-
-`[preencher: link da cópia da planilha modelo, com compartilhamento "Qualquer pessoa com o link: Leitor"]`
-
-## 4. Como fizemos
+## 3. Como fizemos
 
 1. **Tratamento das vendas:** padronizamos os nomes dos setores (ignorando caixa, acentos e espaços), recalculamos a faixa horária a partir do horário, convertemos `R$ 1.239,64` em número, padronizamos `estoque_zerado` e removemos as linhas repetidas. Conferimos o resultado com os números da aba LEIA-ME. Base tratada: `dados/vendas_tratada.csv`.
 2. **Preparação dos relatos:** criamos `faixa_horaria` a partir de `data_hora` e separamos os relatos de problema (Fila, Estoque, Pagamento) dos 4 pontos de venda: 39 dos 49 relatos.
@@ -23,13 +19,13 @@ Python (pandas, matplotlib e seaborn). Notebook: `analise/analise.ipynb`.
 4. **Mapas de calor e variação:** um mapa de vendas e um de relatos; a variação de cada faixa é comparada com a faixa anterior do mesmo local.
 5. **Ponto crítico:** entre as células em que as vendas caíram, escolhemos a de mais relatos de problema (desempate pela maior queda percentual).
 
-## 5. Mapas de calor
+## 4. Mapas de calor
 
 ![Mapa de vendas](imagens/mapa_vendas.png)
 
 ![Mapa de relatos](imagens/mapa_relatos.png)
 
-## 6. Respostas às 3 perguntas
+## 5. Respostas às 3 perguntas
 
 **1) Em qual horário e setor houve mais reclamação?** Considerando relatos de Fila, Estoque e Pagamento nos 4 pontos de venda: o par com mais reclamações é **Praça de Alimentação, 20h - 22h (10 relatos)**. Por local, lidera o Bar Central (12 relatos); por horário, 20h - 22h concentra 22 dos 39 relatos.
 
@@ -45,7 +41,7 @@ Python (pandas, matplotlib e seaborn). Notebook: `analise/analise.ipynb`.
 **3) Onde e quando as reclamações coincidem com a queda nas vendas? Que problema mais fez o festival perder dinheiro?**
 `[preencher após rodar o notebook com o vendas_original.csv completo: ponto crítico, variação das vendas, problema que mais custou dinheiro e o número que sustenta]`
 
-## 7. Resumo (contrato de saída)
+## 6. Resumo (contrato de saída)
 
 | Campo | Valor |
 |---|---|
@@ -55,7 +51,7 @@ Python (pandas, matplotlib e seaborn). Notebook: `analise/analise.ipynb`.
 | variacao_vendas | `[preencher]` |
 | recomendacoes | `[preencher]` |
 
-## 8. Recomendações para a diretoria
+## 7. Recomendações para a diretoria
 
 > **Rascunho para o squad revisar.** As três recomendações abaixo partem dos relatos (49 mensagens) e dos dados operacionais do Bar Central, que estão completos nas duas noites. Ajustem depois de ver o ponto crítico e a variação das vendas, e escrevam em conjunto, como pede o desafio.
 
