@@ -1,15 +1,11 @@
 # Desafio 03 — Festival Ilha do Som
 
-Onde e por que o festival perdeu dinheiro? Cruzamos as vendas por horário com os relatos do público (14 e 15/11/2026) para achar o ponto crítico e propor um plano de ação para a diretoria.
-
-> ✏️ **Antes de entregar:** troquem tudo o que estiver marcado com `[preencher ...]`. Os itens de nomes e link dependem do squad; a Pergunta 3 e o Resumo dependem de rodar o notebook com o `vendas_original.csv` completo.
-
 ## 1. Squad
 
 | Integrante | Trilha |
 |---|---|
-| `[preencher: nome]` | Ciência de Dados |
-| `[preencher: nome]` | Automação |
+| `Felipe` | Ciência de Dados |
+| `Felipe` | Automação |
 
 ## 2. Ferramenta usada
 
