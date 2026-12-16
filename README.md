@@ -45,11 +45,11 @@ Python (pandas, matplotlib e seaborn). Notebook: `analise/analise.ipynb`.
 
 | Campo | Valor |
 |---|---|
-| ponto_critico | `[preencher]` |
-| principal_motivo | `[preencher]` |
-| qtd_relatos_ponto_critico | `[preencher]` |
-| variacao_vendas | `[preencher]` |
-| recomendacoes | `[preencher]` |
+| ponto_critico | `Local e faixa, no formato Praça de Alimentação, 20h - 22h` |
+| principal_motivo | `A tag mais frequente no ponto crítico` |
+| qtd_relatos_ponto_critico | `Número de relatos de Fila, Estoque e Pagamento ali` |
+| variacao_vendas | `Percentual no formato -24%` |
+| recomendacoes | `As 3 recomendações no formato 1) ... 2) ... 3) ...` |
 
 ## 7. Recomendações para a diretoria
 
